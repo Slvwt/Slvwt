@@ -19,5 +19,5 @@
     TOOLS & TECHNOLOGIES
   </h6>
 
-  <img height="36" src="https://skillicons.dev/icons?i=git,github,vscode,raspberrypi" />
+  <img height="36" src="https://skillicons.dev/icons?i=git,github,vscode,blender,raspberrypi" />
 </p>
