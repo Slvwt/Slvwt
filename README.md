@@ -3,7 +3,7 @@
     LANGUAGES
   </h6>
 
-  <img height="36" src="https://skillicons.dev/icons?i=js,bash,html,css" />
+  <img height="36" src="https://skillicons.dev/icons?i=js,lua,luau,bash,html,css" />
 </p>
 
 <p style="width:100%;">
